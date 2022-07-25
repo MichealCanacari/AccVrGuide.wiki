@@ -24,7 +24,7 @@ To update OpenComposite, run OpenComposite.exe again. The text at the bottom of 
 ## Install OpenXR Tools for Windows Mixed Reality
 Go to the Microsoft store, search "OpenXR Tools for Windows Mixed Reality" and download. Change the following settings,
 
-* [OpenXR Tools Settings](https://discordapp.com/channels/753384256738426951/776513975437230082/981939592901034064)
+* [OpenXR Tools Settings](https://cdn.discordapp.com/attachments/776513975437230082/981939592674549820/unknown.png)
 * [Setup and Desktop Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929078431031326/unknown.png)
 * [Headset Display Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929318169071656/unknown.png)
 
