@@ -30,7 +30,7 @@ I also implemented XMP in my bios so that from a RAM perspective I made sure I w
 On each of these steps including overclocking your system, it is important that you consistently test as you go. Trust me when I say, there is nothing more frustrating than blindly implementing everything in this guide, something doesn't work and now you are blindly debugging what is the problem. If you test each step, after implementing and get a fatal error, simply undo your last step and your back on track, or at least have a point in time to understand where the problem is coming from. 
 
 ## Plan to back everything up
-No matter which of these implementation options you are implementing, first back up your system to recover (always a good idea)- and as you go, if you are touching engine files, config files, etc. Always keep a copy of the original - rename it in the folder. Trust me it will come in handy along the way. Especially if you end up trying all of the options. 
+No matter which of these implementation options you are planning to use, first back up your system to recover (always a good idea)- and as you go, if you are touching engine files, config files, etc. Always keep a copy of the original - rename it in the folder. Trust me it will come in handy along the way. Especially if you end up trying all of the options. 
 
 # Options for optimizing
 There are three different guides here and they all have their pros and cons, all of which are different implemenations up-scaling techniques, aimed at improve FPS by reducing load on the GPU:
