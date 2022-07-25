@@ -33,11 +33,11 @@ On each of these steps including overclocking your system, it is important that 
 No matter which of these implementation options you are planning to use, first back up your system to recover (always a good idea)- and as you go, if you are touching engine files, config files, etc. Always keep a copy of the original - rename it in the folder. Trust me it will come in handy along the way. Especially if you end up trying all of the options. 
 
 # Options for optimizing
-There are three different guides here and they all have their pros and cons, all of which are different implemenations up-scaling techniques, aimed at improve FPS by reducing load on the GPU:
+There are three different guides here and they all have their pros and cons, all of which are different implementations up-scaling techniques, aimed at improving FPS by reducing the load on the GPU, below are the options and what is required:
 
-* In-Game FSR/DLSS - tweaking in-game settings, Mixed Reality, SteamVR, Nvidia control panel. 
-* FSR Implementation SteamVR - tweaking in-game settings, mixed reality, Nvidia control panel, SteamVR, engine files, VRPerformance Toolkit implementation. 
-* FSR Implementation OpenXR - tweaking in-game settings, mixed reality, Nvidia control panel, engine files, OpenXR implementation & toolkit. 
+* **In-Game FSR/DLSS** - tweaking in-game settings, Mixed Reality, SteamVR, Nvidia control panel. 
+* **FSR Implementation SteamVR** - tweaking in-game settings, mixed reality, Nvidia control panel, SteamVR, engine files, VRPerformance Toolkit implementation. 
+* **FSR Implementation OpenXR** - tweaking in-game settings, mixed reality, Nvidia control panel, engine files, OpenXR implementation & toolkit. 
 
 # Pros & Cons of the options
 **In-Game FSR** The main benefit, this is incredibly low-touch - you are using all settings that are very supported, and easy to implement/learn. There are a ton of videos on optimizing this way. For my purpose, unfortunately, I had to make too many compromises. Specifically, I was constantly having to balance performance versus clarity. However, without a doubt - if this works for your system, it's the easiest & best choice. 
