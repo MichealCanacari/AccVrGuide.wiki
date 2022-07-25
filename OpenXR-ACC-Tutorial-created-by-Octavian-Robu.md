@@ -24,14 +24,12 @@ To update OpenComposite, run OpenComposite.exe again. The text at the bottom of 
 ## Install OpenXR Tools for Windows Mixed Reality
 Go to the Microsoft store, search "OpenXR Tools for Windows Mixed Reality" and download. Change the following settings,
 
-[OpenXR Tools Settings](https://discordapp.com/channels/753384256738426951/776513975437230082/981939592901034064)
-
-[Setup and Desktop Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929078431031326/unknown.png)
-
-[Headset Display Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929318169071656/unknown.png)
+* [OpenXR Tools Settings](https://discordapp.com/channels/753384256738426951/776513975437230082/981939592901034064)
+* [Setup and Desktop Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929078431031326/unknown.png)
+* [Headset Display Settings](https://cdn.discordapp.com/attachments/776513975437230082/981929318169071656/unknown.png)
 
 ## OpenXR Toolkit
-Allows adjustment of FSR, resolution and monitoring frames (very important do not skip). Download the [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
+Allows adjustment of FSR, resolution, and monitoring frames (very important do not skip). Download the [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
 
 Now boot ACC (in VR), press ctrl+f2 - a purple overlay should display. Set the following settings in the OpenXR overlay (purple menu) 
 
