@@ -35,12 +35,12 @@ No matter which of these implementation options you are implementing, first back
 # Options for optimizing
 There are three different guides here and they all have their pros and cons:
 
-* In-Game FSR - tweaking in game settings, Mixed Reality, SteamVR, Nvidia control panel. 
+* In-Game FSR/DLSS - tweaking in game settings, Mixed Reality, SteamVR, Nvidia control panel. 
 * FSR Implementation SteamVR - tweaking in game settings, mixed reality, Nvidia control panel, SteamVR, engine files, VRPerformance Toolkit implementation. 
 * FSR Implementation OpenXR - tweaking in game settings, mixed reality, Nvidia control panel, engine files, OpenXR implementation & toolkit. 
 
 # Pros & Cons of the options
-**In-Game FSR ** The main benefit, this is incredibly low-touch - you are using all settings that are very supported, easy to implement and learn. There are a ton of videos on optimizing this way. For my purpose unfortunately, I had to make too many compromises. Specifically, I was constantly having to balance performance versus clarity. However, without a doubt - if this works for your system, it's the easiest & best choice. 
+**In-Game FSR** The main benefit, this is incredibly low-touch - you are using all settings that are very supported, easy to implement and learn. There are a ton of videos on optimizing this way. For my purpose unfortunately, I had to make too many compromises. Specifically, I was constantly having to balance performance versus clarity. However, without a doubt - if this works for your system, it's the easiest & best choice. 
 
 **FSR Implementation SteamVR** Solid benchmark, has pretty great clarity and good performance - better optimized than in-game FSR options. Was pretty easy tutorial to follow and required minimal invasiveness. I would have not had issues using this approach long-term, the challenge for me was there still some stuttering on certain corners that I was being nitpicky about, that I just couldn't tweak away. 
 
