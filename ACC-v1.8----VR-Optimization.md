@@ -1,6 +1,6 @@
 # Introduction
 
-As of version 1.8 getting ACC to run in a way that is performant and also visually clear is quite a challenge. Being personally frustrated with the different methods of optimization, it has become evident that there is a lot of good info out there but equally a lot of not so good. Unfortunately, due to the limitation of screen capturing tools, it can be quite tough to judge what works well and what doesn't without implementing it yourself. 
+As of version 1.8 getting ACC to run in a way that is performant and also visually clear is quite a challenge. Being personally frustrated with the different methods of optimization, it has become evident that there is a lot of good info out there but equally a lot of not so good info. Unfortunately, due to the limitation of screen capturing tools, it can be quite tough to judge what works well and what doesn't without implementing it yourself. 
 
 ## Goal
 
