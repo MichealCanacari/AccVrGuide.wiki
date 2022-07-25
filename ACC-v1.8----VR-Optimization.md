@@ -55,5 +55,5 @@ There are three different guides here and they all have their pros and cons, all
 * [Suba Guy - Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2606988229)
 
 ## FSR Implemenation OpenXR
-* [Octavian Robu - github Guide](www.google.com)
+* [Octavian Robu - github Guide](https://github.com/MichealCanacari/AccVrGuide/wiki/OpenXR---ACC-Tutorial---Octavian-Robu)
 
