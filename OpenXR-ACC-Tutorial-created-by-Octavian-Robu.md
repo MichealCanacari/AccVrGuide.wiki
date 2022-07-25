@@ -41,14 +41,14 @@ Exit the menu and quit ACC
 ## ACC In-Game Settings File
 Add these settings to your video settings. *Documents\Assetto Corsa Competizione\Customs\VideoSettings
 
-[best_90.json](https://discordapp.com/channels/753384256738426951/776513975437230082/981938382420709386)
+* [best_90.json](https://discordapp.com/channels/753384256738426951/776513975437230082/981938382420709386)
 
 ## ACC Engine.INI Config File
 Then replace your engine.ini file, the easiest way to find this is using the windows search feature or 
 
 *steamapps\common\Assetto Corsa Competizione\AC2\Binaries\Win64
 
-[Engine.ini](https://cdn.discordapp.com/attachments/776513975437230082/981938838479974400/Engine.ini)
+* [Engine.ini](https://cdn.discordapp.com/attachments/776513975437230082/981938838479974400/Engine.ini)
 
 ## Menu Bug
 Not sure this is needed anymore
