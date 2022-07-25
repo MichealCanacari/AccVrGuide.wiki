@@ -1,7 +1,6 @@
 # NVIDA Settings 
 Make sure you have NVIDIA Control Panel then: 
-Open > Manage 3D Settings (located on the left, select a task links) > Program Settings > (Select a Program to customize) Assetto Corsa Competizione
- ![](https://1drv.ms/u/s!Anz-fBRGban_qVS6bGw_LSPiDVha?e=hY6oyJ)
+Open > Manage 3D Settings (located on the left, select a task links) > Program Settings > (Select a Program to customize) Assetto Corsa Competizione [Nvidia 1](https://drive.google.com/file/d/1ObZ2ttVkWU-cqMcf3-kVYFZhwZX1Ydax/view?usp=sharing)
 
 ## OpenXR OpenComposite
 Allows you to stop using SteamVR for more performant OpenXR 
