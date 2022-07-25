@@ -12,7 +12,7 @@ Just like learning how different settings in a car change the behavior of your v
 
 ## Hardware Specs 
 
-All of the options below have been configured with my setup - all of them for my system, all work pretty well (some better than others). Of course, know there are compromises and benefits to each one. I will do my best to summarize these along the way. 
+All of the options below have been configured with my setup - all work pretty well (some better than others). Of course, know there are compromises and benefits to each one. I will do my best to summarize these along the way. 
 
 * Ryzen 7 5800X
 * GeForce RTX3080 
