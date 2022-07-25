@@ -52,7 +52,7 @@ There are three different guides here and they all have their pros and cons, all
 * [HAM VR - Benchmarks DLSS/FSR + Pixel Density](https://www.youtube.com/watch?v=ai3nIL3Qlq8)
 
 ## FSR Implementation SteamVR
-* [Suba Guy - Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2606988229)
+* [Scuba Guy - Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2606988229)
 
 ## FSR Implemenation OpenXR
 * [Octavian Robu - github Guide](https://github.com/MichealCanacari/AccVrGuide/wiki/OpenXR---ACC-Tutorial---Octavian-Robu)
